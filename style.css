@@ -1,0 +1,168 @@
+:root {
+  --bg-main: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-card: #111111;
+  --border-color: #1c1c1c;
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #9a9a9a;
+
+  --accent: #00ff9c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(5, 5, 5, 0.9);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.nav-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.8rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a {
+  margin-left: 1.2rem;
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--text-primary);
+}
+
+/* CONTAINERS */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.container.narrow {
+  max-width: 700px;
+}
+
+/* HERO */
+.hero {
+  min-height: calc(100vh - 56px);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at top,
+      #0c0c0c 0%,
+      #050505 60%
+    );
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 6vw, 3.4rem);
+  margin-bottom: 0.5rem;
+}
+
+.hero h2 {
+  font-size: clamp(1.1rem, 4vw, 1.6rem);
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: var(--text-secondary);
+  margin-bottom: 2.2rem;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2.2rem;
+  border-radius: 12px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.btn:hover {
+  background-color: var(--accent);
+  color: #000;
+}
+
+/* SECTIONS */
+.section {
+  padding: 3.8rem 0;
+}
+
+.about,
+.github {
+  background-color: var(--bg-secondary);
+}
+
+.skills {
+  background-color: var(--bg-main);
+}
+
+.section h3 {
+  font-size: 1.9rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.section p {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* SKILLS */
+.skills-grid {
+  margin-top: 2.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 1.1rem;
+  border-radius: 14px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  padding: 1.3rem;
+  text-align: center;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
