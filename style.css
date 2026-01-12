@@ -166,3 +166,20 @@ body {
   color: var(--text-secondary);
   font-size: 0.9rem;
 }
+
+.nav-links a.active {
+  color: var(--text-primary);
+}
+
+#toTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  display: none;
+  cursor: pointer;
+}
